@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Golden Springs Driving School Kampala Uganda</title>
+  <meta name="description" content="Contact Golden Springs Driving School in Kampala, Uganda. Call, WhatsApp, or fill in our booking form. Open Mon–Sat 7am–6pm.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contact">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">
+      <img src="Golden springs driving university.png" alt="Golden Springs Driving School Logo" class="logo-img">
+      <div class="logo-text">
+        <span class="logo-name">Golden Springs</span>
+        <span class="logo-tagline">Driving School</span>
+      </div>
+    </div>
+
+    <nav class="nav-bar" aria-label="Main navigation">
+      <div class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="courses.html">COURSES</a>
+        <a href="gallery.html">OUR MACHINES</a>
+        <a href="contact.html">CONTACT US</a>
+      </div>
+    </nav>
+
+    <div class="header-cta">
+      <a href="contact.html" class="btn-book">BOOK A LESSON</a>
+    </div>
+
+    <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" aria-hidden="true">
+    <div class="mobile-nav-links">
+      <a href="index.html">HOME</a>
+      <a href="about.html">ABOUT</a>
+      <a href="courses.html">COURSES</a>
+      <a href="gallery.html">OUR MACHINES</a>
+      <a href="contact.html">CONTACT US</a>
+    </div>
+    <a href="contact.html" class="btn-book mobile-nav-book">BOOK A LESSON</a>
+  </div>
+
+  <!-- CONTACT HERO -->
+  <section class="contact-hero">
+    <div class="contact-hero-content" data-reveal>
+      <h1>Contact <span class="highlight">Our Team</span></h1>
+      <p>Have questions about permits, pricing, or schedules? Get in touch with us today — we'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section">
+    <div class="container contact-grid">
+
+      <!-- INFO PANEL -->
+      <div class="contact-info-panel" data-reveal="left">
+        <h2>Get In <span class="highlight">Touch</span></h2>
+        <p>Our office is open throughout the week to help you register and plan your practical lessons.</p>
+
+        <div class="info-details-list">
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div class="info-text">
+              <h3>Our Main Office</h3>
+              <p>Kampala, Uganda</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div class="info-text">
+              <h3>Call or WhatsApp</h3>
+              <p><a href="tel:+256744131492">+256 744 131 492</a></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">✉️</div>
+            <div class="info-text">
+              <h3>Email Enquiries</h3>
+              <p><a href="mailto:goldensprings008@gmail.com">goldensprings008@gmail.com</a></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">⏰</div>
+            <div class="info-text">
+              <h3>Working Hours</h3>
+              <p>Mon – Sat: 7:00 AM – 6:00 PM<br>Sundays: Closed</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- GOOGLE MAPS EMBED — Kampala, Uganda -->
+        <div class="map-wrapper">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127672.48095816263!2d32.53016165!3d0.31628005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbc0f90b38943%3A0xc2baf6e27fe10e6!2sKampala%2C%20Uganda!5e0!3m2!1sen!2sug!4v1694000000000"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Golden Springs Driving School location — Kampala, Uganda">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- BOOKING FORM PANEL -->
+      <div class="contact-form-panel" data-reveal="right" data-delay="100">
+        <h2>Book a Lesson <span class="highlight">/ Message Us</span></h2>
+        <p style="color:var(--text-muted);margin-bottom:1.5rem;font-size:0.95rem;">
+          Fill in the form below and we'll send your booking details straight to our WhatsApp — quick and easy!
+        </p>
+
+        <form id="booking-form" class="booking-form" novalidate>
+
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="name" placeholder="Enter your full name" autocomplete="name" required>
+            <span class="field-error" id="full-name-error" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="phone-number">Phone Number</label>
+            <input type="tel" id="phone-number" name="phone" placeholder="e.g. 0744 131 492" autocomplete="tel" required>
+            <span class="field-error" id="phone-number-error" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="course-select">Select Driving Course</label>
+            <select id="course-select" name="course" required>
+              <option value="" disabled selected>-- Choose a Course --</option>
+              <option value="beginner">Beginner Course</option>
+              <option value="standard">Standard Comprehensive Course</option>
+              <option value="refresher">Refresher Course</option>
+              <option value="general-inquiry">General Inquiry</option>
+            </select>
+            <span class="field-error" id="course-select-error" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message-box">Your Message or Notes <span style="color:var(--text-muted);font-weight:400">(optional)</span></label>
+            <textarea id="message-box" name="message" rows="4"
+              placeholder="Tell us about your driving experience, preferred schedule, or any questions..."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="submit-btn" class="btn-whatsapp">
+              💬 Send via WhatsApp
+            </button>
+            <a href="tel:+256744131492" class="btn-secondary">
+              📞 Call Instead
+            </a>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-content" data-reveal="scale">
+      <h2>Don't wait — start driving <span class="highlight">today!</span></h2>
+      <p>Spots fill up fast. Book your first lesson now and take the first step toward your licence.</p>
+      <div class="cta-buttons">
+        <a href="https://wa.me/256744131492" target="_blank" rel="noopener" class="btn-whatsapp">💬 WhatsApp Us Now</a>
+        <a href="courses.html" class="btn-secondary">View Courses →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="Golden springs driving university.png" alt="Golden Springs Logo" class="footer-logo-img">
+          <span class="footer-logo-name">Golden Springs</span>
+        </div>
+        <p>Uganda's trusted driving school, helping students become safe and confident drivers since 2014.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="courses.html">Courses</a>
+        <a href="gallery.html">Our Machines</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="https://wa.me/256744131492" target="_blank" rel="noopener" class="social-link">
+            <span class="social-icon wa">💬</span> WhatsApp
+          </a>
+          <a href="https://www.youtube.com/@GoldenSprings" target="_blank" rel="noopener" class="social-link">
+            <span class="social-icon yt">▶️</span> YouTube
+          </a>
+          <a href="https://www.facebook.com/GoldenSprings" target="_blank" rel="noopener" class="social-link">
+            <span class="social-icon fb">📘</span> Facebook
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Golden Springs Driving School. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="courses.html">Our Courses</a>
+        <a href="about.html">Our Story</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <!-- TOAST CONTAINER -->
+  <div class="toast-container" aria-live="polite"></div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
